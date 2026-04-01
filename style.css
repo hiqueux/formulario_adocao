@@ -1,0 +1,71 @@
+body {
+    font-family: Fantasy Papyrus;
+    background: #144a52;
+}
+
+
+main {
+    width: 400px;
+    margin: auto;
+    background: rgb(6, 94, 42);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+h2 {
+    text-align: center;
+    color: #cecaca;
+}
+
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+
+button:hover {
+    background: #45a049;
+}
+
+
+label {
+    font-weight: bold;
+    color: rgb(199, 209, 218);
+    display: inline-block;
+    width: 300px;
+}
+
+
+input[type="checkbox"] {
+    vertical-align: middle;
+}
+
+
+#resultado {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+.sim{
+    color: rgb(199, 209, 218);
+}
+
+
+.nao{
+    color: rgb(199, 209, 218);
+}
